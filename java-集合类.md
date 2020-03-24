@@ -6,3 +6,4 @@ vector是一个比较老的集合了。
 数据结构都可以为null
 weakHashMap和hashmap的区别就是，它是一个弱引用。
 https://www.cnblogs.com/gjfbk/p/9072949.html
+concurrenthashmap 对于1.8的改动，主要是把同键的链表替换成了红黑树，然后把分段加锁去掉了。用sync替换了retreenlock https://blog.csdn.net/qq_38983577/article/details/81986220
