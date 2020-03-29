@@ -20,3 +20,4 @@ Key实际使用的索引
 key_len 索引长度
 rows 查询结果所需读取总行数
 Extra 表示查询详细信息,distinct 完美，只查一行。using index,只查索引，using where 整行数据过滤。Using temporary，使用临时表。Using filesort 使用了额外的排序。
+filtered 存储引擎返回的数据被mysql过滤后，剩下的比例。
