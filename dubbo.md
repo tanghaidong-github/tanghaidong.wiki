@@ -14,3 +14,4 @@
 1.  dubbo牛逼的泛化实现，对任意方法名，任意参数都可以实现。
 1.  dubbo回声测试，可以测试所有服务是否正常，所有服务默认都实现了EchoService 接口。
 1.  dubbo的上下文获取，RpcContext，记录的是最新调用者的数据。
+1.  RpcContext 上的 setAttachment可以用来隐士传参
