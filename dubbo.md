@@ -16,3 +16,4 @@
 1.  dubbo的上下文获取，RpcContext，记录的是最新调用者的数据。
 1.  RpcContext 上的 setAttachment可以用来隐士传参
 1.  dubbo基于nio的可以实现异步调用。
+1.  dubbo的执行也可以是异步的。
