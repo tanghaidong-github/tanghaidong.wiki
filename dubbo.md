@@ -17,3 +17,4 @@
 1.  RpcContext 上的 setAttachment可以用来隐士传参
 1.  dubbo基于nio的可以实现异步调用。
 1.  dubbo的执行也可以是异步的。
+1.  dubbo可以本地自己调用自己，好处是会执行filter方法。
