@@ -31,3 +31,4 @@
 1.  dubbo可以优雅停机，就是不发起接受新服务，然后静等现有服务结束或超时。
 1.  dubbo不需要别的容器，只需要执行这个方法就可以启动服务 org.apache.dubbo.container.Main
 1.  dubbo不支持分布式事务。dubbo可以自动到处jstack堆栈。
+1.  dubbo filter就是一个类似spring aop的东西。就是装饰器模式。
