@@ -1,3 +1,4 @@
+1.  dubbo主页 http://dubbo.apache.org/zh-cn/docs/user/references/xml/dubbo-service.html
 1.  dubbo失败后的策略，快速失败，快速重试，忽略等等
 1.  dubbo的负载均衡算法，随机，轮询，最少调用量
 1.  dubbo的线程模型，固定线程数，是否启用新线程执行，还是在原有线程上执行。
