@@ -1,3 +1,4 @@
+https://ifeve.com/google-guava/
 1. Optional<T> 用来处理null问题。
 1. checkArgument 用来条件判断，不满足会抛出异常
 1. Objects.equal(null, null);可以满足null对象的比对。
