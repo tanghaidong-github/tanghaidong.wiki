@@ -13,3 +13,4 @@ https://ifeve.com/google-guava/
 1. 比较方便的够造一个list， List<String> theseElements = Lists.newArrayList("alpha", "beta", "gamma");
 1. Lists.partition(List, int) 可以将list拆分成多个子list
 1. Sets.difference(Set, Set) 比对两个set的不同值。Maps.difference(Map, Map)。
+1. ListenableFuture 可以在异步执行的时候注册回调函数。
