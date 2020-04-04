@@ -12,3 +12,5 @@ http://jm.taobao.org/2017/01/12/rocketmq-quick-start-in-10-minutes/
 1. rocket mq支持固定几个时间点的延迟消息，比如延迟1分钟，5秒等。
 1. 消费失败重试，主要分两种情况，一种消息本身有问题，重试几乎没有用。一种是依赖的服务短暂不可用，重试基本能解决。
 1. 广播消息，所有消费者都要消费一遍，普通消息，只有一个消费者消费。
+1. rocket物理部署结构，name server 类似zk，负责存储topic对应的master broker，具体的broker负责存储消息。
+1. rocket mq 消息索引和消息体是分离的。
