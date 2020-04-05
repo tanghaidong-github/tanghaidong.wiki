@@ -17,4 +17,8 @@ https://ifeve.com/google-guava/
 1. Joiner joiner = Joiner.on("; ").skipNulls(); return joiner.join("Harry", null, "Ron", "Hermione");连接字符串
 1. Splitter 可以按照正则拆分，可以按照固定长度拆分，功能更强大。
 1. CharMatcher 字符匹配器，可以只保留数字等等。
+1. bytes = string.getBytes(Charsets.UTF_8);Charsets不容易出错
+1. List.indexOf（） 返回首次出现的地方。
+1. UnsignedInts和UnsignedLongs无符号数据支持
+
 
