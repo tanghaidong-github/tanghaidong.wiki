@@ -1,3 +1,5 @@
+![](https://upload-images.jianshu.io/upload_images/13587608-7ced95a31c934e65?imageMogr2/auto-orient/strip|imageView2/2/format/webp)
+https://www.jianshu.com/p/734cf729d77b
 1. 一个topic分为多个partition，每个consumer group里有多个consumer，共同消费所有partition
 1. Kafka提供的是“At least once”模型，消息offset可以有zookeeper指定，也可以由consumer指定。
 1. kafka不记录消息状态，只记录offset。由消费者去记录是否成功消费。
