@@ -3,7 +3,7 @@
 1. kafka不记录消息状态，只记录offset。由消费者去记录是否成功消费。
 1. kafka的消息是顺序io，持久化到磁盘。单机100k每秒的消息。也就是10万级。
 1. kafka的消息长久保留。便于多次消费。
-1. kafka支持批量发送消息。
+1. kafka支持批量发送消息，批量消费消息，只返回offset，没有ack，可能会丢消息。
 1. kafka消息在partition里是有序的。
 1. kafka通过扩展partition可以极大的增加吞吐量。
 1. Broker：Kafka节点，一个Kafka节点就是一个broker，多个broker可以组成一个Kafka集群。
