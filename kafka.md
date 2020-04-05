@@ -17,5 +17,5 @@ https://www.jianshu.com/p/734cf729d77b
 1. 在kafka中,partition中的消息只有一个consumer在消费,且不存在消息状态的控制,也没有复杂的消息确认机制,可见kafka broker端是相当轻量级的.
 1. kafka可以设置最少一次和最多一次，push到consumer后立即修改offset就是最多一次，等到consumer反馈offset后在记录就是最少一次。
 1. kafka的消息备份是基于partition的，即一个主partition对应多个副partition，不同partition放在不同broker上。
-
-
+1. Producer端使用zookeeper用来"发现"broker列表,以及和Topic下每个partition leader建立socket连接并发送消息.
+1. Consumer端使用zookeeper用来注册consumer信息,其中包括consumer消费的partition列表等,同时也用来发现broker列表,并和partition leader建立socket连接,并获取消息。
