@@ -14,3 +14,7 @@ https://ifeve.com/google-guava/
 1. Lists.partition(List, int) 可以将list拆分成多个子list
 1. Sets.difference(Set, Set) 比对两个set的不同值。Maps.difference(Map, Map)。
 1. ListenableFuture 可以在异步执行的时候注册回调函数。
+1. Joiner joiner = Joiner.on("; ").skipNulls(); return joiner.join("Harry", null, "Ron", "Hermione");连接字符串
+1. Splitter 可以按照正则拆分，可以按照固定长度拆分，功能更强大。
+1. CharMatcher 字符匹配器，可以只保留数字等等。
+
