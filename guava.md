@@ -22,4 +22,6 @@ https://ifeve.com/google-guava/
 1. UnsignedInts和UnsignedLongs无符号数据支持
 1. Range.closed(1, 4).containsAll(Ints.asList(1, 2, 3));判断一个区间是否包含指定的数值。
 1. ContiguousSet.create(Range.greaterThan(0), DiscreteDomain.integers());离散域即某种类型的全部值。
-
+1. Files.asByteSource(File)，Files.asCharSource(File, Charset)，文件读取方法。
+1. HashFunction 同样是hashcode，这个方法比原生的防碰撞等级高。
+1. Maths方法可以控制溢出，可以算最大公约数，
