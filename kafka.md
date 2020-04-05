@@ -19,3 +19,4 @@ https://www.jianshu.com/p/734cf729d77b
 1. kafka的消息备份是基于partition的，即一个主partition对应多个副partition，不同partition放在不同broker上。
 1. Producer端使用zookeeper用来"发现"broker列表,以及和Topic下每个partition leader建立socket连接并发送消息.
 1. Consumer端使用zookeeper用来注册consumer信息,其中包括consumer消费的partition列表等,同时也用来发现broker列表,并和partition leader建立socket连接,并获取消息。
+![image](http://upload-images.jianshu.io/upload_images/13587608-31ec6569005cb495?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
