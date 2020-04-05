@@ -1,0 +1,14 @@
+1. 一个topic分为多个partition，每个consumer group里有多个consumer，共同消费所有partition
+1. Kafka提供的是“At least once”模型，消息offset可以有zookeeper指定，也可以由consumer指定。
+1. kafka不记录消息状态，只记录offset。由消费者去记录是否成功消费。
+1. kafka的消息是顺序io，持久化到磁盘。单机100k每秒的消息。也就是10万级。
+1. kafka的消息长久保留。便于多次消费。
+1. kafka支持批量发送消息。
+1. kafka消息在partition里是有序的。
+1. kafka通过扩展partition可以极大的增加吞吐量。
+1. Broker：Kafka节点，一个Kafka节点就是一个broker，多个broker可以组成一个Kafka集群。
+1. Topic：一类消息，消息存放的目录即主题，例如page view日志、click日志等都可以以topic的形式存在，Kafka集群能够同时负责多个topic的分发。
+1. Partition：topic物理上的分组，一个topic可以分为多个partition，每个partition是一个有序的队列
+1. Segment：partition物理上由多个segment组成，每个Segment存着message信息
+1. Producer : 生产message发送到topic
+1. Consumer : 订阅topic消费message, consumer作为一个线程来消费
