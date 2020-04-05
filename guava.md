@@ -20,5 +20,6 @@ https://ifeve.com/google-guava/
 1. bytes = string.getBytes(Charsets.UTF_8);Charsets不容易出错
 1. List.indexOf（） 返回首次出现的地方。
 1. UnsignedInts和UnsignedLongs无符号数据支持
-
+1. Range.closed(1, 4).containsAll(Ints.asList(1, 2, 3));判断一个区间是否包含指定的数值。
+1. ContiguousSet.create(Range.greaterThan(0), DiscreteDomain.integers());离散域即某种类型的全部值。
 
