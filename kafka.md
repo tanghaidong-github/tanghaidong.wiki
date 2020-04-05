@@ -13,3 +13,4 @@
 1. Producer : 生产message发送到topic
 1. Consumer : 订阅topic消费message, consumer作为一个线程来消费
 1. 在kafka中,partition中的消息只有一个consumer在消费,且不存在消息状态的控制,也没有复杂的消息确认机制,可见kafka broker端是相当轻量级的.
+1. kafka可以设置最少一次和最多一次，push到consumer后立即修改offset就是最多一次，等到consumer反馈offset后在记录就是最少一次。
