@@ -28,3 +28,4 @@ https://www.jianshu.com/p/734cf729d77b
 1. 将第i个Partition的第j个副本分配到第((i + j) mod n)个Broker上.
 1. 不是严格的JMS， 因此kafka对消息的重复、丢失、错误以及顺序型没有严格的要求。（这是与AMQ最大的区别）
 1. Kafka提供了两套consumer api，分为high-level api和sample-api。Sample-api 是一个底层的API 
+1. 发布者每次可发布多条消息（将消息加到一个消息集合中发布）， consumer每次迭代消费一条消息。
