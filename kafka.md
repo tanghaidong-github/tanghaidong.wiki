@@ -26,4 +26,4 @@ https://www.jianshu.com/p/734cf729d77b
 1. 将所有N Broker和待分配的i个Partition排序.
 1. 将第i个Partition分配到第(i mod n)个Broker上.
 1. 将第i个Partition的第j个副本分配到第((i + j) mod n)个Broker上.
-
+1. 不是严格的JMS， 因此kafka对消息的重复、丢失、错误以及顺序型没有严格的要求。（这是与AMQ最大的区别）
