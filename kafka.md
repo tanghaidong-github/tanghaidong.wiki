@@ -22,3 +22,8 @@ https://www.jianshu.com/p/734cf729d77b
 ![image](http://upload-images.jianshu.io/upload_images/13587608-31ec6569005cb495?imageMogr2/auto-orient/strip%7CimageView2/2/w/1240)
 1. segment file组成：由2大部分组成，分别为index file和data file，此2个文件一一对应，成对出现，后缀".index"和“.log”分别表示为segment索引文件、数据文件.
 1. segment文件命名规则：partion全局的第一个segment从0开始，后续每个segment文件名为上一个全局partion的最大offset(偏移message数)。数值最大为64位long大小，19位数字字符长度，没有数字用0填充。
+1. 副本分配算法如下：
+1. 将所有N Broker和待分配的i个Partition排序.
+1. 将第i个Partition分配到第(i mod n)个Broker上.
+1. 将第i个Partition的第j个副本分配到第((i + j) mod n)个Broker上.
+
