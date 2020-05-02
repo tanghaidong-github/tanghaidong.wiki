@@ -9,5 +9,4 @@
 1. fork和join 用于分派工作，汇总结果，fork是启动子线程，join是等待子线程的执行结果。
 1. AtomicBoolean Integer Long 是三个原子操作类，都是用Unsafe类的cas方式实现的。
 1. countDownLantch就是大家吃饭，等你们吃完了主线程去刷碗，cyclicBarrair就是大家人齐了才能吃饭。
-![](https://www.processon.com/view/link/5ead047af346fb177ba56ba9)
 
